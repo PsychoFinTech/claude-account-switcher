@@ -1,4 +1,4 @@
-# Claude Account Switcher
+# claude-account-switcher (browser)
 
 Seamlessly switch between multiple Claude AI accounts with one click.
 
