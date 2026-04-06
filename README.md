@@ -1,4 +1,4 @@
-# claude-account-switcher (browser)
+# claude-account-switcher ( chromium browser : chrome ,edge ,brave )
 
 Seamlessly switch between multiple Claude AI accounts with one click.
 
